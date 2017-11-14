@@ -1,6 +1,6 @@
 Welcome to the kubernetesRobot wiki!
 
-design:
+requirements:
 
 a) read kubernetes API DOCS from  https://kubernetes.io/docs/api-reference/v1.8/#resource-operations
 
