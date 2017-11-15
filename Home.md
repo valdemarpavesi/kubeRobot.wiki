@@ -6,6 +6,6 @@ https://kubernetes.io/
 
 http://robotframework.org/
 
-[report](https://github.com/valdemarpavesi/kubeRobot/blob/master/report/report.html)
+[report](https:https://rawgit.com/valdemarpavesi/kubeRobot/master/report/report.html)
 
 [GitHub](https://github.com/valdemarpavesi/kubeRobot/)
