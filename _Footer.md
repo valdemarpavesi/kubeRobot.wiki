@@ -1,2 +1,1 @@
-![](https://goo.gl/images/U6rvjr)
-![](https://goo.gl/images/VgiS9s)
+![](https://github.com/valdemarpavesi/kubeRobot/blob/master/docs/kuberobot.png)
